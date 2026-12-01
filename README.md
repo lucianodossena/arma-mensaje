@@ -1,4 +1,4 @@
-# Armar mensaje
+# Arma mensaje
 
 Arma el mensaje para escribirle a un proveedor (por ejemplo, en Alibaba): elegís en qué momento estás y se marcan solas las preguntas que conviene hacer. Lo completás en español y lo copiás en español o en inglés. Gratis, sin internet y en un solo archivo.
 
@@ -6,7 +6,7 @@ Es parte de **Producto Ganador+**.
 
 ## ¿Para qué sirve?
 
-Escribirle bien al proveedor ahorra idas y vueltas: con preguntas claras y numeradas te contesta todo junto y con números. Armar mensaje te ayuda a escribirlo:
+Escribirle bien al proveedor ahorra idas y vueltas: con preguntas claras y numeradas te contesta todo junto y con números. Arma mensaje te ayuda a escribirlo:
 
 1. **Contás qué consultás:** el producto, la cantidad, el link de la publicación y a dónde va el envío.
 2. **Elegís para qué es:** primer contacto, pedir la muestra, después de la muestra, negociar el precio, volver a pedir, cómo va mi pedido, no me contestó, algo llegó mal o pedir una aclaración. Cada uno marca las preguntas que conviene hacer en ese momento.
@@ -15,9 +15,9 @@ Escribirle bien al proveedor ahorra idas y vueltas: con preguntas claras y numer
 
 ## ⬇️ Descargar
 
-**[Descargar la última versión (armar-mensaje.zip)](https://github.com/lucianodossena/armar-mensaje/releases/latest/download/armar-mensaje.zip)**
+**[Descargar la última versión (arma-mensaje.zip)](https://github.com/lucianodossena/arma-mensaje/releases/latest/download/arma-mensaje.zip)**
 
-Las versiones anteriores y lo que cambió en cada una están en [Releases](https://github.com/lucianodossena/armar-mensaje/releases).
+Las versiones anteriores y lo que cambió en cada una están en [Releases](https://github.com/lucianodossena/arma-mensaje/releases).
 
 ## Todo lo que tiene
 
@@ -33,16 +33,16 @@ Las versiones anteriores y lo que cambió en cada una están en [Releases](https
 
 ## Cómo se abre
 
-1. Descargá `armar-mensaje.zip` y descomprimilo.
-2. Abrí `armar-mensaje.html` con doble clic (Chrome, Edge, Safari o Firefox).
+1. Descargá `arma-mensaje.zip` y descomprimilo.
+2. Abrí `arma-mensaje.html` con doble clic (Chrome, Edge, Safari o Firefox).
 
 No hay que instalar nada ni crear una cuenta.
 
 ## Cómo actualizar a una versión nueva
 
-Entrá a **☰ › Acerca de Armar mensaje** y tocá **Buscar actualizaciones**. Si hay una versión nueva, te muestra qué cambió y la descargás ahí mismo.
+Entrá a **☰ › Acerca de Arma mensaje** y tocá **Buscar actualizaciones**. Si hay una versión nueva, te muestra qué cambió y la descargás ahí mismo.
 
-Para pasarte, descomprimila y poné el `armar-mensaje.html` nuevo **en lugar del viejo, en la misma carpeta y con el mismo nombre**: así lo que tenías guardado sigue ahí.
+Para pasarte, descomprimila y poné el `arma-mensaje.html` nuevo **en lugar del viejo, en la misma carpeta y con el mismo nombre**: así lo que tenías guardado sigue ahí.
 
 ## Tus datos
 
